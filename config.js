@@ -28,8 +28,8 @@
 const CONFIG = {
   // ── Recipient Info ────────────────────────────────────────────
   name: "Siti Sacintu",
-  photo: "./f1.jpg",      // Place your photo in the img/ folder
-  music: "./lagu1.mp3",     // Place your music in the music/ folder
+  photo: "./f1.jpg",
+  music: "./lagu1.mp3",
 
   // ── Theme Colors ──────────────────────────────────────────────
   // A toggle button lets the viewer switch between dark & light mode.
@@ -70,17 +70,19 @@ const CONFIG = {
     {
       type: "chatbox",
       message:
-        "Happy birthday to youu!! Wishing you a wonderful year ahead filled with joy, love, and endless happiness!",
+        "Selamat ulang tahun, Siti Sacintu! Semoga tahun ini membawa banyak hal baik, ketenangan, dan kebahagiaan untukmu.",
       buttonText: "Send",
     },
     {
       type: "ideas",
       lines: [
-        "That's what I was going to do.",
-        "But then I stopped.",
-        "I realised, I wanted to do something <strong>special</strong>.",
-        "Because,",
-        "You are Special <span>:)</span>",
+        "Sebenarnya aku mau nulis ucapan yang biasa aja.",
+        "Tapi terus berhenti.",
+        "Karena aku ngerasa kamu layak dapat sesuatu yang lebih <strong>spesial</strong>.",
+        "Tulis kata-kata panjang pertamamu di sini...",
+        "Lanjutkan kalimat berikutnya di baris baru seperti ini...",
+        "Tambahkan baris sebanyak yang kamu mau, asal tiap baris diakhiri koma.",
+        "Dan di baris terakhir, tutup dengan <strong>Happy Birthday!</strong>",
       ],
       bigLetters: "SO",
     },
@@ -99,8 +101,8 @@ const CONFIG = {
     },
     {
       type: "profile",
-      wishTitle: "Happy Birthday!",
-      wishText: "May the js.prototypes always be with you! ;)",
+      wishTitle: "Happy Birthday, Siti!",
+      wishText: "Semoga langkahmu ke depan selalu dimudahkan dan penuh cerita indah.",
     },
     {
       type: "fireworks",
