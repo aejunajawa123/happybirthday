@@ -29,7 +29,7 @@ const CONFIG = {
   // ── Recipient Info ────────────────────────────────────────────
   name: "Siti Sacintu",
   photo: "./f1.jpg",      // Place your photo in the img/ folder
-  music: music: "./lagu1.mp3",     // Place your music in the music/ folder
+  music: "./lagu1.mp3",     // Place your music in the music/ folder
 
   // ── Theme Colors ──────────────────────────────────────────────
   // A toggle button lets the viewer switch between dark & light mode.
@@ -55,7 +55,7 @@ const CONFIG = {
   sections: [
     {
       type: "greeting",
-      title: "Hi",
+      title: "Hi Siti Sacintu",
       subtitle: "I really like your name btw!",
     },
     {
