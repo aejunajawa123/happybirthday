@@ -296,3 +296,59 @@ const CONFIG = {
     },
   ],
 };
+// ── Tombol Pause / Lanjut ─────────────────────────────
+(() => {
+  let paused = false, root = null, anims = [];
+  const queue = [];
+  const _setTimeout = window.setTimeout.bind(window);
+  const _clearTimeout = window.clearTimeout.bind(window);
+  const _setInterval = window.setInterval.bind(window);
+  const cancelled = new Set();
+
+  // Tahan timer selama pause
+  window.setTimeout = (fn, ms, ...args) => {
+    if (typeof fn !== "function") return _setTimeout(fn, ms, ...args);
+    const id = _setTimeout(function run() {
+      if (cancelled.has(id)) return;
+      if (paused) queue.push(run);
+      else fn(...args);
+    }, ms);
+    return id;
+  };
+  window.clearTimeout = (id) => { cancelled.add(id); _clearTimeout(id); };
+  window.setInterval = (fn, ms, ...args) =>
+    _setInterval(() => { if (!paused) fn(...args); }, ms);
+
+  function toggle() {
+    paused = !paused;
+    if (paused) {
+      if (window.gsap?.globalTimeline) gsap.globalTimeline.pause();
+      else if (window.TimelineLite) { root = TimelineLite.exportRoot(); root.pause(); }
+      anims = (document.getAnimations?.() || []).filter(a => a.playState === "running");
+      anims.forEach(a => a.pause());
+    } else {
+      if (window.gsap?.globalTimeline) gsap.globalTimeline.resume();
+      else if (root) root.resume();
+      anims.forEach(a => a.play());
+      queue.splice(0).forEach(run => run());
+    }
+  }
+
+  function addButton() {
+    const btn = document.createElement("button");
+    btn.textContent = "⏸ Pause";
+    btn.style.cssText =
+      "position:fixed;left:16px;bottom:16px;z-index:99999;padding:10px 18px;" +
+      "border:0;border-radius:999px;background:#f472b6;color:#fff;font-size:14px;";
+    btn.onclick = (e) => {
+      e.stopPropagation();
+      toggle();
+      btn.textContent = paused ? "▶ Lanjut" : "⏸ Pause";
+    };
+    document.body.appendChild(btn);
+  }
+
+  if (document.readyState === "loading")
+    document.addEventListener("DOMContentLoaded", addButton);
+  else addButton();
+})();
