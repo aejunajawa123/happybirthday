@@ -55,7 +55,7 @@ const CONFIG = {
   sections: [
     {
       type: "greeting",
-      title: "Hi Siti Sacintu",
+      title: "Hi",
       subtitle: "Barakallah Fii Umrik ya uri Army...",
     },
     {
@@ -123,7 +123,7 @@ const CONFIG = {
     {
       type: "profile",
       wishTitle: "Happy Birthday, Siti Sacintu!",
-      wishText: "Be healthy and feel grateful always ya biar bahagia.",
+      wishText: "Semoga sehat selalu dan tetap jadi anak yang baik hati.",
     },
     {
       type: "fireworks",
