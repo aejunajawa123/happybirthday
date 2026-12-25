@@ -28,8 +28,8 @@
 const CONFIG = {
   // ── Recipient Info ────────────────────────────────────────────
   name: "Siti Sacintu",
-  photo: "./f1.jpg",      // Place your photo in the img/ folder
-  music: "./lagu1.mp3",     // Place your music in the music/ folder
+  photo: "./f1.jpg",
+  music: "./lagu1.mp3",
 
   // ── Theme Colors ──────────────────────────────────────────────
   // A toggle button lets the viewer switch between dark & light mode.
@@ -56,7 +56,7 @@ const CONFIG = {
     {
       type: "greeting",
       title: "Hi Siti Sacintu",
-      subtitle: "I really like your name btw!",
+      subtitle: "Barakallah Fii Umrik ya uri Army...",
     },
     {
       type: "countdown",
@@ -65,29 +65,52 @@ const CONFIG = {
     },
     {
       type: "announcement",
-      text: "It's your birthday!! :D",
-    },
-    {
-      type: "chatbox",
-      message:
-        "Happy birthday to youu!! Wishing you a wonderful year ahead filled with joy, love, and endless happiness!",
-      buttonText: "Send",
+      text: "Udah 23 ya Alhamdulillah,",
     },
     {
       type: "ideas",
       lines: [
-        "That's what I was going to do.",
-        "But then I stopped.",
-        "I realised, I wanted to do something <strong>special</strong>.",
-        "Because,",
-        "You are Special <span>:)</span>",
+        `Diumur segini, waktunya bingung memulai dari mana,`,
+        `Ambisi, mimpi semuanya jadi bias banget, kepentok sama kenyataan yang ada.`,
+        `'Ohh hidup tuh gini ya'`,
+        `'Ohh mau jadi ini tuh susah banget ya'`,
+        `'Gimana nanti aku kedepannya?'`,
+        `'Mereka ko udah disana ya, ko aku masih gini aja'`,
+        `'Apa nikah aja gitu, ada yang ngurus, ada yang nafkahin' dan tuntutan-tutan lain dari keluarga yang minta feedback dari titel sarjana.`,
+        `Semuanya muter dikepala, tapi gaada yang bisa diputusin kelanjutannya gimana kan ya? Kita udah terbiasa mikirin hal-hal yang kita takutin duluan, trus so soan ngejudge tahu hasilnya bakal kaya gimana pake analisis murahan kita dan ujung-ujungnya ngejalanin hidup yang biasa sambil ngerutukin nasib lagi. Manusianya sendiri yang ga berusaha ambil langkah, manusianya sendiri yang nyalahin hidupnya. YA BETUL! manusia emang se sembrono itu.`,
+        `Yang aku dapet dari umur 23,`,
+        `Ternyata emang begitu, ternyata semua hal yang kita pusingin tuh emang yang mereka sebutin tumbuh jadi dewasa, dan gaada yang kasih kelas khusus buat jadi dewasa, kalau ada kayanya udah 4 sks di kampus (walaupun aku belum kuliah, tapi insha Allah anggep aja udah S2 di Belanda, hehe). Jadi ya emang gini, tiba-tiba dari segala arah nuntut harus sesuai standar orang-orang dari mulai perilaku, pasangan nanti, karir dan mungkin sampai tampilan dan tetek bengeknya.`,
+        `Para manusia yang udah dewasa duluan atau udah ngelewatin tahap dewasa ngerangkum ringkasan hidupnya jadi tuntutan hidup, yang sebenernya gak bisa kita mengerti di usia segini, bahkan mereka juga gak ngerti ini pas waktu seusia kitanya. Cuman, dengan niat kasih sayangnya mereka pengen kita lebih baik ngejalanin hidupnya, meskipun mereka juga gabisa jelasin atas segala pola kehidupan kita yang terjadi karena meskipun polanya sama tetap aja hidup itu selalu baru.`,
+        `Dari pemikiran itu aku sedikit sadar, kalau orang-orang yang layu sebelum mekar itu yang banyak ngelewatin momennya, khususnya diumur seginian. Alasannya? karena TAKUT. Takut ujungnya gak seindah sesuai validasi orang-orang sukses lainnya.`,
+        `Padahal ya, takut itu wajar, semua orang ngerasa gitu, kan ini pertama kali ya buat kita diumuran segini, buktinya Idgitaf bikin lagu Takut yang liriknya emang bahas ketahukan yang dirasain anak umur 20han.`,
+        `Tapi kita gaboleh trus bikin lingkaran setan diketakutan itu. Kita kan gausah jadi sukses yang sama kaya orang-orang, kita cukup buat sukses versi terbaik bagi hidup kita aja. Gausah jadi milyarder juga, beneran cukup yang terbaik buat diri kita aja, dan kita sendiri yang tau, batasan terbaiknya sampai mana.`,
+        `Poinnya itu bukan di output hasil sukses kita jadi orang yang punya banyak uang atau rumah trus kendaraan dimana-mana, bukan banget! Poinnya itu tolong berusaha dulu sebelum menyerahkan alur hidup sama Allah. Karena Allah nyuruh banget kita berusaha dulu, toh segala potensinya udah dikasih. (Q.S. Ar-Rad:11).`,
+        `Sekarang, Alhamdulillah kita sama-sama tau kalau tujuan hidup itu untuk mencari ridho Allah. Itu hint yang besar banget, karena dari situ kita udah satu langkah jadi lebih baik. Kita udah jadi manusia yang bisa ngebedain benar dan salah. Sisanya apa?`,
+        `Sisa selanjutnya adalah berusaha, kalau pake konsep terima kasih, kita harus menyadari kalau kita udah terima banyak potensi dari Allah. Menjadi S1 meskipun dibidang Manajemen yang terlalu umum ini juga rezeki, karena banyak orang yang gak dapetin nikmat kuliah. Kita itu seharusnya udah jadi manusia yang baik secara akal. Jadi dengan potensi itu ayo kita kasih sesuatu buat dunia ini (khususnya dunia kita masing-masing) karena Allah, cuman buat Allah gausah mikirin omongan manusia, apalagi yang jelas-jelas cuman berkomentar aja.`,
+        `Ayo kita sukses dengan versi kita masing-masing, dengan waktu kita masing-masing dan buktiin kalau kita bersyukur atas banyak potensi Allah. Dari segala aspek termasuk dakwah sebisa kita.`,
+        `Jadi Sayangku Cinta, aku gak maksud menggurui, karena aku nulis ini juga buat reminder bagi diri aku sendiri.`,
+        `Karena sendirian akan lebih menyusahkan, dan kesuksesan akan terlalu menggembirakan kalau dirasain sendiri. So, aku pengen ajak kamu,`,
+        `Ayo Menjadi lebih berani,`,
+        `Ayo Menjadi lebih Konsisten,`,
+        `Ayo Berusaha lagi,`,
+        `Ayo Rasain bareng nano-nanonya perjuangan,`,
+        `Kita belum tau batas kita dimana,`,
+        `Tapi kita tau kita punya potensi.`,
+        `Let's be the best version of us because of Allah.`,
+        `If the world tries to test you and you feel sad, remember that we have each other. Gak ada yang menyangka kalau kamu bakal jadi circle terdekat aku dan aku bersyukur buat itu Sayangku Cinta.`,
+        `Jadi, yuk banyak ceritain apapun yang butuh kamu ceritain karena aku juga pengen banyak cerita ke kamu apapun hehe. Mari saling mendukung mencapai ridho Allah bersama. Semoga Allah permudah segala niat baik kita.`,
+        `Once again,`,
+        `Barakallah Fii Umrik ya uri Army...`,
+        `Be healthy and feel grateful always ya biar bahagia,`,
+        `Selamat menikmati akhir tahun juga, semoga kita dan keluarga semua panjang umur dan menjadi lebih baik di tahun 2023 dan seterusnya.`,
+        `You never know that I love you and am so grateful to have you in my circle, Allah is the best planner. <3 <3 <3`,
       ],
-      bigLetters: "SO",
+      bigLetters: "23",
     },
     {
       type: "quote",
-      text: "The more you praise and celebrate your life, the more there is in life to celebrate.",
-      author: "Oprah Winfrey",
+      text: "Sesungguhnya Allah tidak mengubah keadaan sesuatu kaum sehingga mereka mengubah keadaan yang ada pada diri mereka sendiri.",
+      author: "QS. Ar-Ra'd: 11",
     },
     {
       type: "stars",
@@ -99,8 +122,8 @@ const CONFIG = {
     },
     {
       type: "profile",
-      wishTitle: "Happy Birthday!",
-      wishText: "May the js.prototypes always be with you! ;)",
+      wishTitle: "Happy Birthday, Siti Sacintu!",
+      wishText: "Be healthy and feel grateful always ya biar bahagia.",
     },
     {
       type: "fireworks",
@@ -112,7 +135,7 @@ const CONFIG = {
     },
     {
       type: "closing",
-      text: "Okay, now come back and tell me if you liked it.",
+      text: "You never know that I love you and am so grateful to have you in my circle, Allah is the best planner. <3 <3 <3",
       replayText: "Or click, if you want to watch it again.",
     },
   ],
