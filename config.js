@@ -55,13 +55,13 @@ const CONFIG = {
   sections: [
     {
       type: "greeting",
-      title: "Hi Siti Sacintu",
+      title: "Hi",
       subtitle: "Barakallah Fii Umrik ya uri Army...",
     },
     {
       type: "countdown",
       from: 3,                    // Countdown from this number
-      goText: "🎉",              // Text shown after countdown ends
+      goText: "CETASSS ceritanya Balon",              // Text shown after countdown ends
     },
     {
       type: "announcement",
