@@ -55,7 +55,7 @@ const CONFIG = {
   sections: [
     {
       type: "greeting",
-      title: "Hi Siti Sacintu",
+      title: "Hi Siti Sacintuu",
       subtitle: "I really like your name btw!",
     },
     {
